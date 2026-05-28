@@ -1,0 +1,15 @@
+[
+  {
+    "board_id": "pynq01",
+    "board_name": "Mock PYNQ Board 01",
+    "board_type": "PYNQ-Z2",
+    "host": "127.0.0.1",
+    "ssh_port": 9090,
+    "ssh_username": "xilinx",
+    "ssh_password": "xilinx",
+    "jupyter_port": 9090,
+    "status": "free",
+    "health": "unknown",
+    "mode": "embedded_jupyter"
+  }
+]
